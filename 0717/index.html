@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>集成电路学院暑期实习日志-2026.07.17 Day9</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+/* 全局入场淡入动画 */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+body {
+    font-family: "Microsoft Yahei", SimHei, sans-serif;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+    line-height: 1.75;
+    color: #222;
+    background-color: #f8faff;
+    animation: fadeIn 0.8s ease-out;
+}
+h1 {
+    text-align: center;
+    color: #194088;
+    border-bottom: 2px solid #194088;
+    padding-bottom: 12px;
+    margin-bottom:24px;
+    font-size: 28px;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+h1:hover {
+    color: #0f2b5c;
+    letter-spacing: 3px;
+}
+.info-box {
+    background: linear-gradient(135deg, #f3f7ff, #e8f0ff);
+    padding: 18px 22px;
+    border-radius: 12px;
+    margin: 18px 0;
+    box-shadow: 0 2px 10px rgba(25, 64, 136, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.info-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(25, 64, 136, 0.12);
+}
+h2 {
+    color: #264b96;
+    margin-top: 36px;
+    border-left: 6px solid #264b96;
+    padding-left: 14px;
+    font-size: 22px;
+    transition: padding-left 0.3s ease;
+}
+h2:hover {
+    padding-left: 20px;
+}
+h3 {
+    color: #1f2937;
+    margin-top: 24px;
+    margin-bottom:12px;
+    font-size: 18px;
+    position: relative;
+}
+h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: #264b96;
+    transition: width 0.4s ease;
+}
+h3:hover::after {
+    width: 100%;
+}
+ul {
+    padding-left: 26px;
+    margin:12px 0;
+}
+ul li {
+    margin: 8px 0;
+    transition: transform 0.2s ease;
+}
+ul li:hover {
+    transform: translateX(6px);
+}
+.img-tip {
+    background: linear-gradient(135deg, #eef4ff, #e1ebfc);
+    padding: 14px 18px;
+    border-radius: 10px;
+    margin: 14px 0;
+    box-shadow: 0 2px 8px rgba(38, 75, 150, 0.06);
+}
+img{
+    max-width:100%;
+    margin:10px 0;
+    border:1px solid #ccd6eb;
+    border-radius:6px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 16px rgba(25, 64, 136, 0.15);
+}
+.gain-box {
+    background: linear-gradient(135deg, #f0f8ff, #e4f0fd);
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(25, 64, 136, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gain-box:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(25, 64, 136, 0.12);
+}
+p{margin:10px 0;}
+</style>
+</head>
+<body>
+    <h1>集成电路学院暑期实习日志</h1>
+    <div class="info-box">
+        <p><strong>实习项目：</strong>制作卡丁车</p>
+        <p><strong>日志日期：</strong>2026年07月17日</p>
+        <p><strong>实习天数：</strong>Day 9</p>
+        <p><strong>今日核心工作：</strong>卡丁车铝型材车架下料、切割与简易车架拼装</p>
+    </div>
+
+    <h2>一、日间工作详细记录</h2>
+    <h3>1. 领取物料</h3>
+    <p>上午前领取车架加工所需4040规格铝型材，配套领取直角角件、螺丝等全部连接标准零件，对照加工图纸清点物料数量，核对型材长度规格。</p>
+
+    <h3>2. 标记各段铝材长度</h3>
+    <p>对照图纸尺寸在铝型材表面划线标记切割点位，做好分段长度记号，规避下料尺寸误差。</p>
+
+    <h3>3. 切割铝材</h3>
+    <p>下午使用切割机按照划线位置完成铝型材分段切割，切割后打磨型材切面毛刺，保证拼接接触面平整。</p>
+        <div class="img-tip">
+        <p>切割后图片</p>
+        <!-- 把图片和html文件放同一个文件夹，填入图片文件名 -->
+        <img src="cut.jpg" alt="切割后图片">
+    </div>
+
+    <h3>4. 进行初步组装</h3>
+    <p>利用切割好的型材与配套角件进行组装拼接，对齐预留安装孔位，锁紧固定螺丝，搭建出整车简易车架雏形。</p>
+    <div class="img-tip">
+        <p>组装图片</p>
+        <!-- 把图片和html文件放同一个文件夹，填入图片文件名 -->
+        <img src="assemble.jpg" alt="组装图片">
+        <p>初步组装</p>
+        <!-- 把图片和html文件放同一个文件夹，填入图片文件名 -->
+        <img src="assemble-rough.jpg" alt="初步组装">
+    </div>
+
+
+    <h2>二、当日难点与解决思路</h2>
+    <ul>
+        <li>角件拼接时型材容易错位，两三个人配合扶住型材对齐孔位，分步拧紧螺丝，避免组装过程中框架歪斜。</li>
+    </ul>
+
+    <h2>三、今日实习收获</h2>
+    <ul>
+        <li>熟悉卡丁车铝型材车架完整下料流程，学会根据图纸清点、领取加工物料，掌握型材划线、切割、打磨基础金工操作；</li>
+        <li>了解4040铝型材搭配各类角件的拼接方式，独立完成简易车架组装，直观理解三维模型到实物车架的转化过程；</li> 
+        <li>实操中意识到下料尺寸、切面平整度会直接影响整车装配精度，后续加工会更加注重划线、切割的精度把控。</li>
+    </ul>
+
+
+</body>
+</html>
