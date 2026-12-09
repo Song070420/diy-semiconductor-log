@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从代码到实物 · 个人日志（HTMLLog）</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;}
+  @keyframes fadeIn{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:translateY(0);}}
+  body{
+    font-family:"PingFang SC","Microsoft Yahei",SimHei,sans-serif;
+    max-width:1000px;margin:0 auto;padding:28px 20px 60px;
+    line-height:1.75;color:#222;background:#f8faff;
+    animation:fadeIn .7s ease-out;
+  }
+  header{
+    background:linear-gradient(135deg,#194088,#2f63b8);
+    color:#fff;border-radius:16px;padding:26px 28px;
+    box-shadow:0 8px 24px rgba(25,64,136,.18);
+  }
+  header h1{font-size:26px;letter-spacing:2px;margin-bottom:10px;}
+  header .meta{font-size:15px;opacity:.92;}
+  header .meta span{display:inline-block;margin-right:22px;}
+  .tag{
+    display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);
+    border-radius:999px;padding:2px 12px;font-size:13px;margin-top:14px;
+  }
+  h2{
+    color:#264b96;margin:34px 0 14px;border-left:6px solid #264b96;
+    padding-left:14px;font-size:20px;
+  }
+  .card{
+    background:#fff;border-radius:12px;padding:18px 22px;
+    box-shadow:0 2px 10px rgba(25,64,136,.08);
+    transition:transform .3s ease,box-shadow .3s ease;
+  }
+  .card:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(25,64,136,.14);}
+  .log-list{list-style:none;display:grid;gap:14px;}
+  .log-list a{
+    display:block;text-decoration:none;color:inherit;width:100%;
+    background:#fff;border-left:5px solid #7aa2e3;border-radius:10px;padding:16px 18px;
+    box-shadow:0 2px 8px rgba(25,64,136,.07);
+    transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+  }
+  .log-list a:hover{transform:translateX(6px);border-color:#194088;box-shadow:0 6px 16px rgba(25,64,136,.14);}
+  .log-list .day{font-size:13px;color:#5b7bbf;letter-spacing:1px;}
+  .log-list .title{font-size:17px;color:#194088;font-weight:600;margin:2px 0 4px;}
+  .log-list .desc{font-size:14px;color:#555;}
+  .nav{
+    display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;
+  }
+  .nav a{
+    font-size:13px;color:#33509a;text-decoration:none;background:#eaf1ff;
+    border-radius:999px;padding:5px 13px;transition:background .2s ease,color .2s ease;
+  }
+  .nav a:hover{background:#194088;color:#fff;}
+  .nav a.active{background:#194088;color:#fff;}
+  footer{margin-top:40px;text-align:center;font-size:13px;color:#8a94a6;}
+  .placeholder{color:#c0392b;font-weight:600;}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>从代码到实物：DIY 半导体设备</h1>
+  <div class="meta">
+    <span>姓名：<b class="placeholder" id="student-name">待填写</b></span>
+    <span>学号：<b class="placeholder" id="student-id">待填写</b></span>
+    <span>班级：半导体 2026-1 班</span>
+  </div>
+  <div class="tag">HTMLLog · 个人日志网站</div>
+</header>
+
+<h2>个人信息</h2>
+<div class="card">
+  <p><strong>课程：</strong>从代码到实物 —— DIY 半导体设备</p>
+  <p><strong>项目：</strong>卡丁车制作（铝型材车架设计、切割、组装）</p>
+  <p><strong>网站说明：</strong>本网站记录课程各阶段的实践过程、遇到的问题与解决方法，按天归档，点击下方日志可查看详细图文。</p>
+</div>
+
+<h2>课程日志</h2>
+<ul class="log-list">
+  <li>
+    <a href="0717/">
+      <div class="day">2026.07.17 · Day 9</div>
+      <div class="title">车架下料、切割与简易车架拼装</div>
+      <div class="desc">领取 4040 铝型材与角件 → 划线标记 → 切割打磨 → 初步组装车架</div>
+    </a>
+  </li>
+</ul>
+
+<h2>课程目录</h2>
+<div class="nav">
+  <a href="#">0 个人简介</a>
+  <a href="#">1 什么是创客</a>
+  <a href="#">2 Git 项目管理</a>
+  <a href="#">3 3D 设计</a>
+  <a href="#">4 3D 打印</a>
+  <a href="#">5 电子焊接</a>
+  <a href="#">6 嵌入式计算</a>
+  <a href="#">7 中期创客项目</a>
+  <a href="#">8 PCB 设计</a>
+  <a href="#">9 激光切割</a>
+  <a href="#">10 设计思维</a>
+  <a href="#">11 期末创新项目</a>
+</div>
+
+<footer>© 2026 · 个人课程日志 · 由 Git 仓库自动发布</footer>
+
+<script>
+  // 只改这一处：把下面两行的值换成你自己的姓名和学号
+  document.getElementById('student-name').textContent = '待填写';
+  document.getElementById('student-id').textContent = '待填写';
+</script>
+
+</body>
+</html>
