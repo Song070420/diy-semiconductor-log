@@ -1197,12 +1197,148 @@ window.COURSE_DATA = {
       title: "期末创新项目",
       en: "FINAL",
       icon: "rocket",
-      lead: "综合运用，完成一件自己的作品。",
+      lead: "机械臂「芯智臂」：结构打印、夹爪装配与步进电机联调。",
       desc:
-        "把一学期学到的东西用到一件真正想做的作品上：选题、方案、制作、调试、展示。这是整份日志的最后一章，也是新的开始。",
+        "期末项目从零搭机械臂：先做夹爪、齿轮和连杆，再排查打印权限、供电、驱动、接线与代码问题。记录开发历程、问题定位和下一步。",
       milestone: true,
-      slots: ["项目选题", "系统方案", "制作过程", "最终展示"],
-      media: []
+      slots: ["结构打印", "夹爪装配", "电控联调", "问题复盘"],
+      notes: [
+        "期末项目做的是机械臂「芯智臂」。目前完成了夹爪、齿轮和连杆的 3D 模型与首件打印，夹爪已装配；电控上有 3 路舵机动作正常，步进电机经排查后更换同型号电机也能转动。整机多关节联动、零位/限位、负载和连续运行还没做。",
+        "12 月 19 日一整天从 09:50 做到 21:30。最开始卡在 3D 打印：模型切片后无法开始，换了两间教室、两种打印机都不行；先后把 3MF 转 STL、核对打印机型和耗材、排除设备占用、故障以及小件翘边，最后发现是源文件没有修改权限，修复后第一件结构件打印成功。",
+        "打印完成后清理、检查并装配夹爪，确认 3 路舵机能动；步进电机完全不转。按供电—驱动—接线—代码—本体逐项排查：5V 供电时电机端只有 0.xV，而电机规格是 12V；改 12V、换驱动、请老师查线并修改代码后，电机只短时动一下又停，驱动板芯片发烫、电机不烫。",
+        "最后换同型号步进电机（NEMA17HS4023S，12V，1.0A，3.6Ω/相，0.13N·m）后立即正常转动，说明原电机本体异常。过程中也发现 5V 供电不足、接线和代码问题；驱动板是否受损、长时间运行是否稳定还要复测，原因没查清前不应长时间通电。",
+        "复盘下来，比较有用的顺序是：多设备复现缩小范围，但最终要回到源文件；电控先量供电再换器件；替换法可以定位执行器本体；芯片发烫必须停下来检查；目前代码是最薄弱的一环，老师修改的版本还没有整理成自己能讲清楚的代码。",
+        "下一步先整理并注释驱动代码、备份可运行版本；检查连杆、齿轮啮合、紧固件和翘边；再做 3 路舵机 + 步进电机的联合动作、零位/限位、负载和连续运行测试；12V 下复测电流和温升；最后把日志、照片和参数继续补进这个页面。"
+      ],
+      devmap: {
+        kicker: "FINAL / 芯智臂",
+        title: "芯智臂",
+        summary: "机械臂 · 结构打印 + 夹爪装配 + 步进联调",
+        chips: ["2026-12-19", "3D打印", "3路舵机", "步进电机"],
+        branches: [
+          {
+            no: "01",
+            title: "项目定位",
+            points: ["机械臂「芯智臂」", "3D 打印夹爪 / 齿轮 / 连杆", "3 路舵机 + 步进电机"]
+          },
+          {
+            no: "02",
+            title: "建模与首件打印",
+            points: ["09:50 核对夹爪、齿轮、连杆模型", "切片后送打", "首件打印验证"]
+          },
+          {
+            no: "03",
+            title: "卡点 1：3D 打印无法开始",
+            points: ["两间教室、两种打印机都不行", "3MF→STL、机型、耗材逐个排除", "设备被占用/故障、小件翘边", "根因：源文件没有修改权限；修复后打印成功"]
+          },
+          {
+            no: "04",
+            title: "夹爪与舵机",
+            points: ["清理、检查打印件", "夹爪装配", "3 路舵机动作正常", "步进电机完全不转"]
+          },
+          {
+            no: "05",
+            title: "卡点 2：步进电机不转",
+            points: ["5V 时电机端仅 0.xV；规格 12V", "改 12V、换驱动、查线、老师改代码仍不转", "芯片发烫、电机不烫", "换同型号电机后正常转动"]
+          },
+          {
+            no: "06",
+            title: "复盘",
+            points: ["多设备复现 ≠ 源头检查", "先量供电，再换器件", "替换法定位执行器本体", "发热必须停机；代码是薄弱环节"]
+          },
+          {
+            no: "07",
+            title: "下一步",
+            points: ["整理并注释驱动代码", "检查连杆、齿轮、紧固件", "联合动作 / 零位 / 限位", "12V 电流、温升与散热"]
+          },
+          {
+            no: "08",
+            title: "当前产出",
+            points: ["夹爪/齿轮/连杆首件打印完成", "夹爪装配完成", "舵机正常；步进单机构验证通过", "整机验证待开展"]
+          }
+        ]
+      },
+      media: [
+        {
+          type: "image",
+          src: "assets/images/project-gripper-worklog.jpg",
+          caption: "夹爪 3D 模型（左）与打印装配实物（右）",
+          fit: "contain"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-printed-parts.jpg",
+          caption: "3D 打印平台上的蓝色结构件",
+          fit: "contain"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-cad-gripper.jpg",
+          caption: "夹爪、齿轮与连杆模型",
+          fit: "contain"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-gripper-assembled.jpg",
+          caption: "打印并装配好的夹爪",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-workbench.jpg",
+          caption: "工作台与打印结构件",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-motor-spec.jpg",
+          caption: "NEMA17HS4023S 步进电机参数",
+          fit: "contain"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-team-1.jpg",
+          caption: "电控联调现场",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-team-2.jpg",
+          caption: "检查接线与调试",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-wiring-desk.jpg",
+          caption: "工作台接线与调试",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-team-3.jpg",
+          caption: "现场联调",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-team-4.jpg",
+          caption: "检查接线",
+          fit: "contain",
+          orientation: "portrait"
+        },
+        {
+          type: "image",
+          src: "assets/images/project-laptop.jpg",
+          caption: "电脑端调试",
+          fit: "contain"
+        }
+      ]
     }
   ]
 };
